@@ -42,12 +42,38 @@ li {
 .header {
     display: flex;
     justify-content: space-between;
+    padding: 24px;
 }
 
 .hero {
     background-color: #1f2937;
 }
 
+.hero-text-2 {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+.slogan {
+    display: flex;
+}
+
+.slogan-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.slogan-header {
+    color: #f9faf8;
+    font-weight: 800;
+    font-size: 48px;
+}
+
 .quote {
     background-color: #e5e7eb;
+}
+
+.navlinks {
+    display: flex;
+    gap: 24px;
 }
