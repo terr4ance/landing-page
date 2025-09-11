@@ -108,8 +108,32 @@ button {
     justify-content: center;
     text-align: center;
 }
+
+.info {
+    flex-basis: 400px;
+}
+
 .quote {
     background-color: #e5e7eb;
+    display: flex;
+    padding: 120px;
+}
+
+.quote-body {
+    flex-basis: 80%;
+}
+
+.quote-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+.quote-attribution {
+    font-size: 24px;
+    color: #1f2937;
+    font-weight: 800;
+    text-align: right;
 }
 
 .navlinks {
