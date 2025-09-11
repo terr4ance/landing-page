@@ -85,6 +85,7 @@ button {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    flex-basis: 50%;
 }
 
 .slogan-header {
@@ -94,11 +95,18 @@ button {
 }
 
 .slogan-img {
-    width: 50%;
+    flex-basis: 50%;
+    display: flex;
 }
 
 .placeholder-img {
-    
+    background-color: grey;
+    color: white;
+    flex-basis: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
 }
 .quote {
     background-color: #e5e7eb;
