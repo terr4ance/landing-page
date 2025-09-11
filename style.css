@@ -15,13 +15,18 @@ ul {
     display: flex;
 }
 
-li {
+a {
     color: #e5e7eb;
     font-size: 18px;
+    text-decoration: none;
+}
+
+.current-page {
+    text-decoration: #FF6600 underline;
 }
 
 button {
-    background-color: #3882f6;
+    background-color: #FF6600;
     border-color: #f9faf8;
     border-style: solid;
     border-radius: 8px;
@@ -46,13 +51,15 @@ button {
     border-style: none;
 }
 
+/* 
 .logo {
     font-size: 24px;
     color: #f9faf8;
 }
+*/
 
 .footer {
-    background-color: #1f2937;
+    background-color: #660066;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -62,11 +69,16 @@ button {
 .header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding-top: 24px;
 }
 
+.worm {
+    aspect-ratio: 1920/609;
+}
+
 .hero {
-    background-color: #1f2937;
+    background-color: #660066;
 }
 
 .hero-text-2, .action-text {
@@ -97,6 +109,7 @@ button {
 .slogan-img {
     flex-basis: 50%;
     display: flex;
+    align-items: center;
 }
 
 .placeholder-img {
@@ -121,13 +134,13 @@ button {
 
 .quote-text {
     font-size: 36px;
-    color: #1f2937;
+    color: #660066;
     font-weight: 300;
 }
 
 .quote-attribution {
     font-size: 24px;
-    color: #1f2937;
+    color: #660066;
     font-weight: 800;
     text-align: right;
 }
@@ -137,7 +150,7 @@ button {
 }
 
 .action-box {
-    background-color: #3882f6;
+    background-color: #FF6600;
     display: flex;
     flex-wrap: wrap;
     gap: 80px;
@@ -165,7 +178,7 @@ button {
 .info-heading {
     font-size: 36px;
     font-weight: 900;
-    color: #1f2937;
+    color: #660066;
     display: flex;
     justify-content: center;
 }
@@ -198,7 +211,7 @@ button {
 }
 
 .info-box {
-    border-color: #3882f6;
+    border-color: #FF6600;
     border-radius: 16px;
     border-width: 4px;
     border-style: solid;
@@ -207,7 +220,7 @@ button {
 }
 
 .info-text {
-    color: #1f2937;
+    color: #660066;
     font-size: 18px;
     text-align: center;
 }
