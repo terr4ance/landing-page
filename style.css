@@ -25,15 +25,15 @@ button {
     border-color: #f9faf8;
     border-style: solid;
     border-radius: 8px;
-    width: auto;
     font-size: 18px;
     font-weight: 800;
     color: #f9faf8;
-    min-width: fit-content;
+    max-width: fit-content;
     padding-left: 32px;
     padding-right: 32px;
     padding-top: 8px;
     padding-bottom: 8px;
+    white-space: nowrap;
 }
 
 .width {
@@ -148,10 +148,20 @@ button {
     border-radius: 8px;
 }
 
+.action-body {
+    flex-shrink: 100;
+}
+
 .action-header {
     color: #f9faf8;
     font-size: 24px;
     font-weight: 800;
+}
+
+.center-vertical {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .navlinks {
