@@ -20,10 +20,30 @@ li {
     font-size: 18px;
 }
 
+button {
+    background-color: #3882f6;
+    border-color: #f9faf8;
+    border-style: solid;
+    border-radius: 8px;
+    width: auto;
+    font-size: 18px;
+    font-weight: 800;
+    color: #f9faf8;
+    width:fit-content;
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
 .width {
-    width: 80%;
+    width: 70%;
     margin-left: auto;
     margin-right: auto;
+}
+
+.no-outline {
+    border-style: none;
 }
 
 .logo {
@@ -42,7 +62,7 @@ li {
 .header {
     display: flex;
     justify-content: space-between;
-    padding: 24px;
+    padding-top: 24px;
 }
 
 .hero {
@@ -56,11 +76,15 @@ li {
 
 .slogan {
     display: flex;
+    gap: 32px;
+    padding-bottom: 80px;
+    padding-top: 80px;
 }
 
 .slogan-text {
     display: flex;
     flex-direction: column;
+    gap: 16px;
 }
 
 .slogan-header {
@@ -69,6 +93,13 @@ li {
     font-size: 48px;
 }
 
+.slogan-img {
+    width: 50%;
+}
+
+.placeholder-img {
+    
+}
 .quote {
     background-color: #e5e7eb;
 }
