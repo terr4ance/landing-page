@@ -139,13 +139,15 @@ button {
 .action-box {
     background-color: #3882f6;
     display: flex;
+    flex-wrap: wrap;
     gap: 80px;
     padding: 40px 80px 40px 80px;
     border-radius: 8px;
 }
 
 .action-body {
-    flex-shrink: 100;
+    flex-basis: 200px;
+    flex-grow: 3;
 }
 
 .action-header {
@@ -183,6 +185,8 @@ button {
 .info {
     display: flex;
     justify-content: space-around;
+    flex-wrap: wrap;
+    align-content: space-around;
 }
 
 .info-container {
@@ -190,6 +194,7 @@ button {
     flex-direction: column;
     gap: 16px;
     flex-basis: 160px;
+    margin: 24px
 }
 
 .info-box {
